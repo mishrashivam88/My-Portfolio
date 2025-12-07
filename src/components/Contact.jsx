@@ -11,7 +11,7 @@ const Contact = () => {
   event.preventDefault();
 
   const formData = new FormData(event.target);
-  formData.append("access_key", "53184d1b-6162-47c0-8e2e-ee5f022d71af");
+   formData.append("access_key", import.meta.env.VITE_WEB3FORM_KEY);
   formData.append("redirect", "false"); 
 
   const response = await fetch("https://api.web3forms.com/submit", {
